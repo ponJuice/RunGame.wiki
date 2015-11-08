@@ -3,7 +3,7 @@
 - [[仕様|Specification]]
   - [[設定|]]
      - [[背景設定|Background]]
-     - [[ストーリ|]]
+     - [[ストーリ|Story]]
      - [[キャラクタ|Characters]]
   - [[ギミック|]]
 - [[イメージ|Images]]
