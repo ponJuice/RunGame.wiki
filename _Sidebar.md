@@ -1,7 +1,11 @@
 - [[Home|Home]]
 - [[会議|Conference]]
 - [[仕様|Specification]]
-- [[キャラクタ|Characters]]
+  - [[設定|]]
+     - [[背景設定|]]
+     - [[ストーリ|]]
+     - [[キャラクタ|Characters]]
+  - [[ギミック|]]
 - [[イメージ|Images]]
 - [[参考サイト|References]]
 - [サイドバー編集](https://github.com/ponJuice/RunGame/wiki/_Sidebar/_edit)
