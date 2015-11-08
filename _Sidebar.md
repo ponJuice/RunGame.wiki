@@ -2,7 +2,7 @@
 - [[会議|Conference]]
 - [[仕様|Specification]]
   - [[設定|]]
-     - [[背景設定|]]
+     - [[背景設定|Background]]
      - [[ストーリ|]]
      - [[キャラクタ|Characters]]
   - [[ギミック|]]
